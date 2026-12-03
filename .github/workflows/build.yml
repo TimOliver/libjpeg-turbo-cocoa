@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version number (e.g. 3.1.3)'
+        description: 'libjpeg-turbo version number (e.g. 3.2.1)'
         required: true
         type: string
 
@@ -23,6 +23,10 @@ jobs:
           xcodebuild -downloadPlatform visionOS
 
       - name: Build all platforms
+        env:
+          # Drive the upstream download from the dispatch input so the zip
+          # names match the checksum step below without editing build.sh.
+          LIBJPEGTURBO_TAG_VERSION: ${{ inputs.version }}
         run: sh build.sh all
 
       - name: Update Package.swift
