@@ -2,7 +2,7 @@
 
 import PackageDescription
 
-let version = "3.1.3"
+let version = "3.2.1"
 let baseURL = "https://github.com/TimOliver/libjpeg-turbo-cocoa/releases/download/\(version)"
 
 let package = Package(
@@ -23,22 +23,22 @@ let package = Package(
         .binaryTarget(
             name: "turbojpeg",
             url: "\(baseURL)/libjpeg-turbo-v\(version)-xcframework-turbojpeg-static.zip",
-            checksum: "f1eef005e7236b9b2c93a9abc104933f302ceac49b272467cd8083c91ca428d6"
+            checksum: "dcdb6cda6c84bcf2ba38d78c1622505d605aa774e7448757614cf97b2969f413"
         ),
         .binaryTarget(
             name: "turbojpeg-dynamic",
             url: "\(baseURL)/libjpeg-turbo-v\(version)-xcframework-turbojpeg-dynamic.zip",
-            checksum: "a969e1abaaccbb9985831bd48468ee92eb533b95fd3a2637d05d35b93b0857a3"
+            checksum: "9a2e3d3d79485991e13baef2768d22e4661ecd7fc8b3367d750cddd39d72d428"
         ),
         .binaryTarget(
             name: "libjpeg",
             url: "\(baseURL)/libjpeg-turbo-v\(version)-xcframework-jpeglib-static.zip",
-            checksum: "44eb9ba8851375c147e4f37e5b311fae186f0506fa581c89dfcaf927e8debaa7"
+            checksum: "c2c02a83994a6f4eebf16a8087d1e4277f6d8d98e87ea2b69113f114dfa3ce3d"
         ),
         .binaryTarget(
             name: "libjpeg-dynamic",
             url: "\(baseURL)/libjpeg-turbo-v\(version)-xcframework-jpeglib-dynamic.zip",
-            checksum: "79a0c547f3e5b46016b01a066f9311734936f65b2d7de283d0d3deb3a64c45aa"
+            checksum: "01b80976706ae7f21fac6ddabb3faaf8a7f0281e31bea43f1f7efadc56be5f55"
         ),
     ]
 )
